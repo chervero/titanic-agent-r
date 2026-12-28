@@ -8,6 +8,7 @@
 ## How to work with me
 - Explain in simple Hebrew. Write the code and the comments in English.
 - Write short and simple code, with a comment above every step.
+- When writing code for plots, add inline comments explaining each component and layer (e.g., data, axes, colors, labels, theme), not just a general comment about the final result.
 - Do only what I asked for.
 - Never change the original data file.
 - Use only the commands in the lists below: the R list for R, the Python list for Python.
